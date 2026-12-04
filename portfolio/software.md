@@ -4,14 +4,14 @@
 
 <div class="software-list">
 
-<a class="software" href="https://github.com/hayatedayon/hayate-reader">
+<a class="software" href="https://hayatedayon.github.io/hayate-reader/">
   <img class="light-only" src="/software/hayate-reader.svg" alt="Hayate Reader">
   <img class="dark-only" src="/software/hayate-reader-dark.svg" alt="Hayate Reader">
   <span class="summary">日本語の縦書きを、<wbr>きれいに、<wbr>軽快に読める <wbr>EPUB・コミック・<wbr>青空文庫リーダー</span>
   <span class="meta">Rust・Tauri ／ Windows・macOS・Linux</span>
 </a>
 
-<a class="software" href="https://github.com/hayatedayon/hayate-library">
+<a class="software" href="https://hayatedayon.github.io/hayate-library/">
   <img class="light-only" src="/software/hayate-library.svg" alt="Hayate Library">
   <img class="dark-only" src="/software/hayate-library-dark.svg" alt="Hayate Library">
   <span class="summary">電子書籍のライブラリを、<wbr>速く探せる本棚に</span>
