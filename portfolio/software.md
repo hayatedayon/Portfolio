@@ -37,7 +37,7 @@
   <img class="light-only" src="/software/dokusho-ud.svg" alt="読書 UD">
   <img class="dark-only" src="/software/dokusho-ud-dark.svg" alt="読書 UD">
   <span class="summary">縦書きでも横書きでも、<wbr>本と同じ組み方で読める <wbr>明朝体・ゴシック体のフォント</span>
-  <span class="meta">Python・fontTools ／ SIL Open Font License 1.1</span>
+  <span class="meta">Python・fontTools ／ SIL Open Font License&nbsp;1.1</span>
 </a>
 
 </div>
@@ -45,7 +45,7 @@
 <style>
 .software-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: 1fr;
   gap: 16px;
   margin-top: 24px;
 }
@@ -90,5 +90,35 @@
 .dark .software .light-only,
 html:not(.dark) .software .dark-only {
   display: none;
+}
+
+/* 640px 以上では、ロゴを左、説明を右に置く横長のカードにする */
+@media (min-width: 640px) {
+  .vp-doc a.software {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-areas:
+      "logo summary"
+      "logo meta";
+    column-gap: 24px;
+    row-gap: 4px;
+    align-items: center;
+  }
+
+  .software img {
+    grid-area: logo;
+    margin-bottom: 0;
+    align-self: center;
+  }
+
+  .software .summary {
+    grid-area: summary;
+    align-self: end;
+  }
+
+  .software .meta {
+    grid-area: meta;
+    align-self: start;
+  }
 }
 </style>
