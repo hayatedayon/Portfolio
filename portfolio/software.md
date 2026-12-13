@@ -20,7 +20,7 @@
   <span class="meta">Rust・Slint ／ Windows・macOS・Linux</span>
 </a>
 
-<a class="software" href="https://github.com/hayatedayon/hayate-kumihan">
+<a class="software" href="https://hayatedayon.github.io/hayate-kumihan/">
   <img class="light-only" src="/software/hayate-kumihan.svg" alt="Hayate Kumihan">
   <img class="dark-only" src="/software/hayate-kumihan-dark.svg" alt="Hayate Kumihan">
   <span class="summary">日本語の本を組んで、<wbr>画面に描ける形にするライブラリ</span>
