@@ -25,6 +25,13 @@
   <span class="meta">Python・fontTools ／ SIL Open Font License 1.1</span>
 </a>
 
+<a class="software" href="https://github.com/hayatedayon/hayate-kumihan">
+  <img class="light-only" src="/software/hayate-kumihan.svg" alt="Hayate Kumihan">
+  <img class="dark-only" src="/software/hayate-kumihan-dark.svg" alt="Hayate Kumihan">
+  <span class="summary">日本語の本を組んで、<wbr>画面に描ける形にするライブラリ</span>
+  <span class="meta">Rust ／ MIT License</span>
+</a>
+
 </div>
 
 <style>
