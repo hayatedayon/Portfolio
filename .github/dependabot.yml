@@ -1,0 +1,64 @@
+version: 2
+updates:
+  # いつもの更新をまとめて、パッケージごとにプルリクエストを開かないようにする。
+  # セキュリティの更新はクールダウンで遅らせない。
+  #
+  # 頻度は毎週 (月曜 9 時 JST)。minor と patch の更新は、CI success が通ったら
+  # .github/workflows/dependabot-auto-merge.yml が自動でマージする。落ちたものは自動では
+  # マージされず、人が直すか調べる。
+  #
+  # メジャー更新は、`npm-major-review` グループにまとめて開かせる。
+  # 名前が `-review` で終わるグループは確認の要るプルリクエストで、dependabot-auto-merge.yml は
+  # 自動でマージしない。人が変更履歴と破壊的変更を読み、作業ブランチで上げて、
+  # プルリクエストは閉じる。
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Tokyo
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: build
+      include: scope
+    open-pull-requests-limit: 3
+    groups:
+      npm:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+      npm-major-review:
+        patterns:
+          - '*'
+        update-types:
+          - major
+
+  # Actions はコミットの SHA で固定してあるので、これが最新に保つ。
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Tokyo
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: build
+      include: scope
+    groups:
+      github-actions:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+      github-actions-major-review:
+        patterns:
+          - '*'
+        update-types:
+          - major
