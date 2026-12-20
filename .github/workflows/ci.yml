@@ -48,6 +48,27 @@ jobs:
       - name: Build
         run: pnpm docs:build
 
+  # software.md のカードが、Hayate シリーズの一覧の写し (scripts/series/shared/) と合っているか。
+  # 写しが手で変えられていないかも見る。標準ライブラリの Python だけで動く。
+  series:
+    name: Check the series cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check the copy, the series list and the cards
+        run: python3 scripts/series/check.py
+
+      - name: Check the series list by itself
+        run: python3 scripts/series/shared/series.py --check
+
   # ブランチの保護のための、ただ 1 つの必須の検査。
   # 検査を足したら、needs にも足す。
   ci-success:
@@ -55,6 +76,7 @@ jobs:
     if: ${{ always() }}
     needs:
       - build
+      - series
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
