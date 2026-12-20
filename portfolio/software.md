@@ -36,7 +36,7 @@
 <a class="software" href="https://hayatedayon.github.io/dokusho-ud-fonts/">
   <img class="light-only" src="/software/dokusho-ud.svg" alt="読書 UD">
   <img class="dark-only" src="/software/dokusho-ud-dark.svg" alt="読書 UD">
-  <span class="summary">縦書きでも横書きでも、<wbr>本と同じ組み方で読める <wbr>明朝体・ゴシック体のフォント</span>
+  <span class="summary">縦書きでも横書きでも、<wbr>本と同じ組み方で読める<wbr>明朝体・ゴシック体のフォント</span>
   <span class="meta">Python・fontTools ／ SIL Open Font License&nbsp;1.1</span>
 </a>
 
